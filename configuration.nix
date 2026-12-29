@@ -22,7 +22,7 @@
   boot.kernelModules = ["wl" "kvm-intel"];
   boot.extraModulePackages = [config.boot.kernelPackages.broadcom_sta];
 
-  networking.hostName = "nixos"; # Define your hostname.
+  networking.hostName = "buetzerbox"; # Define your hostname.
   # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
 
   # Configure network proxy if necessary
