@@ -12,7 +12,7 @@
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   nixpkgs.config.permittedInsecurePackages = [
-    "broadcom-sta-6.30.223.271-63-6.18.70"
+    "broadcom-sta-6.30.223.271-63-6.18.71"
   ];
 
   # Use the systemd-boot EFI boot loader.
@@ -86,6 +86,7 @@
     enable = true;
     clean.enable = true;
     clean.extraArgs = "--keep-since 4d --keep 3";
+    flake = "/etc/nixos";
   };
 
   # Allow unfree packages
